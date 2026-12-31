@@ -17,7 +17,7 @@ dependencies {
     // Source: https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-engine
     testImplementation("org.junit.jupiter:junit-jupiter-engine:6.1.2")
     testImplementation("org.junit.platform:junit-platform-launcher:6.0.3")
-    testImplementation("org.mockito:mockito-core:5.23.0")
+    testImplementation("org.mockito:mockito-core:5.25.0")
 
 }
 
